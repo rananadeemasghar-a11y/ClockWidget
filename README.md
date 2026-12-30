@@ -1,1 +1,1 @@
-Redmi13ClockWidget
+ClockWidget
